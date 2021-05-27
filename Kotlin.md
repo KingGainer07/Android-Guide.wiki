@@ -9,3 +9,17 @@ Whenever Kotlin targets JavaScript, the Kotlin compiler converts the .kt file in
 
 # Kotlin - Basic Types
 
+|Type|Size|
+|---|---|
+|Double|64|
+|Float|32|
+|Long|64|
+|Int|32|
+|Short|16|
+|Byte|8|
+
+In the following example, we will see how Kotlin works with different data types. Please enter the following set of code in our coding ground.
+
+
+
+
