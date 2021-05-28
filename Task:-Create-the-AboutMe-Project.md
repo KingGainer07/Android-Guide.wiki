@@ -31,7 +31,14 @@ Android Studio will take a moment to generate the project files.
 ***
 
 # Task: Change the root layout to use LinearLayout
-In a LinearLayout view group, the UI elements are arranged either horizontally or vertically.
+In this task, you change the generated root ViewGroup to a LinearLayout. You also arrange the UI elements vertically.
+View groups
+
+A ViewGroup is a view that can contain child views, which are other views and view groups. Views that make up a layout are organized as a hierarchy of views with a view group as the root.
+
+In a LinearLayout view group, the UI elements are arranged either horizontally or vertically. 
+
+![](https://developer.android.com/codelabs/kotlin-android-training-linear-layout/img/6ad9b15635c00d6.png)
 
 Change the root layout so that it uses a LinearLayout view group:
 
