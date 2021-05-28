@@ -31,7 +31,7 @@ Android Studio will take a moment to generate the project files.
 ***
 
 # Task: Change the root layout to use LinearLayout
-In a LinearLayout view group, the UI elements are arranged either horizontally or vertically. 6ad9b15635c00d6.png
+In a LinearLayout view group, the UI elements are arranged either horizontally or vertically.
 
 Change the root layout so that it uses a LinearLayout view group:
 
