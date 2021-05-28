@@ -40,4 +40,4 @@
 # [Android Internal Storage](https://www.journaldev.com/9383/android-internal-storage-example-tutorial)
 # [Android External Storage](https://www.journaldev.com/9400/android-external-storage-read-write-save-file)
 # [Android Shared Preferences Overview](https://www.journaldev.com/9412/android-shared-preferences-example-tutorial)
-# [ndroid SQLite](https://www.journaldev.com/9438/android-sqlite-database-example-tutorial)
+# [Android SQLite](https://www.journaldev.com/9438/android-sqlite-database-example-tutorial)
