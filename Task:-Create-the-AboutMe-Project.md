@@ -60,7 +60,7 @@ To see the Layout Editor, click the Design tab. The screenshot below shows the p
 
 ***
 1. Design editor: Displays a visual representation of your screen layout in design view, blueprint view, or both. The design editor is the main part of the Layout Editor.
-2. Toolbar: Provides buttons to configure your layout's appearance in the design editor, and to change some layout attributes. For example, to change the display of your layout in the design editor, use the Select Design Surface 6ead2a235898582a.png drop-down menu:
+2. Toolbar: Provides buttons to configure your layout's appearance in the design editor, and to change some layout attributes. For example, to change the display of your layout in the design editor, use the Select Design Surface ![](https://developer.android.com/codelabs/kotlin-android-training-linear-layout/img/6ead2a235898582a.png) drop-down menu:
  
    * Use Design for a real-world preview of your layout.
    * Use Blueprint to see only outlines for each view.
@@ -132,4 +132,15 @@ You just added a resource using the resource editor. You can also extract resour
     Run your app. A TextView with your name is displayed.
 
 ![](https://developer.android.com/codelabs/kotlin-android-training-linear-layout/img/1be23a2ef0060743.png)
+
+# Task: Add an ImageView
+
+An ImageView is a view for displaying image resources. For example, an ImageView can display Bitmap resources such as PNG, JPG, GIF, or WebP files, or it can display a Drawable resource such as a vector drawing.
+
+There are image resources that come with Android, such as sample icons, avatars, and backgrounds. You will add one of these resources to your app.
+
+    1.Display the layout file In the Design tab, then drag an ImageView from the Palette pane to below name_text in the Component Tree. The Resources dialog opens.
+    2.Select Drawable if it's not already selected.
+    3.Expand android, scroll, and select btn_star_big_on. It's the yellow star ed9e7408639f572a.png.
+    4. Click OK.
 
