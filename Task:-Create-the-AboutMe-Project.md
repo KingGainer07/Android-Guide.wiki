@@ -151,3 +151,36 @@ There are image resources that come with Android, such as sample icons, avatars,
     3.Expand android, scroll, and select btn_star_big_on. It's the yellow star ed9e7408639f572a.png.
     4. Click OK.
 
+![](https://developer.android.com/codelabs/kotlin-android-training-linear-layout/img/96ddb0c8629bfed3.png)
+
+The star image is added to the layout below your name. Because you have a vertical LinearLayout, views you add are vertically aligned.
+
+5.Switch to the Text tab and look at the generated ImageView code. The width is set to match_parent, so the view will be as wide as its parent element. The height is set to wrap_content, so the view will be as tall as its content. The ImageView references the btn_star_big_on drawable.
+
+`<ImageView`
+   `android:id="@+id/imageView"`
+   `android:layout_width="match_parent"`
+   `android:layout_height="wrap_content"`
+   `app:srcCompat="@android:drawable/btn_star_big_on" />`
+
+
+    6.To rename the id of the ImageView, right-click on "@+id/imageView" and select Refactor > Rename.
+    7.In the Rename dialog, set the id to @+id/star_image. Click Refactor.
+
+![](https://developer.android.com/codelabs/kotlin-android-training-linear-layout/img/f34cbff50dc0db5d.png)
+
+***
+
+
+    8.In the Design tab, in the Component Tree, click the warning icon ffb7c8bfebfde1ca.png next to star_image. The warning is for a missing contentDescription, which screen readers use to describe images to the user.
+    9.In the Attributes pane, click the three dots ... next to the contentDescription attribute. The Resources dialog opens.
+    10.In the Resources dialog, select Add new resource > New string Value. Set the Resource name field to yellow_star, and set the Resource value field to Yellow star. Click OK.
+    11.Use the Attributes pane to add a top margin of 16dp (which is @dimen/layout_margin) to the yellow_star**,** to separate the star image from the name.
+    12.Run your app. Your name and the star image are displayed in your app's UI.
+
+![](https://developer.android.com/codelabs/kotlin-android-training-linear-layout/img/e4977de4652ceab6.png)
+
+
+
+
+
