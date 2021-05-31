@@ -157,7 +157,51 @@ Below is the example code of onDetach() method.
 `// add your code here which executes when fragment has been disassociated from its hosting activity`
 `}`
 
-# Fragment Lifecycle Example In Android Studio:
+# Fragment Example In Android Studio:
+
+
+
+***
+Step 1: Create a new project and name it AndroidFragmentDemo
+
+![](https://github.com/KingGainer07/Android-Guide/blob/main/Picture/Android03.png)
+
+***
+Step 2: Open res -> layout ->activity_main.xml (or) main.xml and add following code:
+
+In this step we open xml file and then create a fragment to display the Fragment in our Activity.
+
+***
+![](https://github.com/KingGainer07/Android-Guide/blob/main/Picture/Android04.png)
+
+***
+Step 3: Now we need a Fragment and a xml layout(xml) file. So create a new Fragment by right click on your package folder and create class and name it FragmentOne,FragmentTwo and add the following code in it.
+
+![](https://github.com/KingGainer07/Android-Guide/blob/main/Picture/Android07.png)
+***
+![](https://github.com/KingGainer07/Android-Guide/blob/main/Picture/Android07_1.png)
+
+***
+
+![](https://github.com/KingGainer07/Android-Guide/blob/main/Picture/Android08.png)
+***
+![](https://github.com/KingGainer07/Android-Guide/blob/main/Picture/Android08_1.png)
+
+***
+Step 4: Open   src -> package -> MainActivity.java.
+***
+The following code in it.
+![](https://github.com/KingGainer07/Android-Guide/blob/main/Picture/Android09.png)
+
+
+***
+Step 5: Run and Output
+The following code in it.
+![](https://github.com/KingGainer07/Android-Guide/blob/main/Picture/Android10.png)
+
+***
+![](https://github.com/KingGainer07/Android-Guide/blob/main/Picture/Android11.png)
+
 
 
 
