@@ -15,7 +15,7 @@ Fortunately, Android handles this with specific callback methods that initiate c
 
 Handling the various lifecycle stages of your activities is crucial to creating a robust and reliable app. The lifecycle of an activity is best illustrated as a step pyramid of different stages linked by the core callback methods:
 
-
+![](https://github.com/KingGainer07/Android-Guide/blob/main/Picture/activity_lifecycle_pyramid.png)
 
 # Fragment Example In Android Studio:
 
